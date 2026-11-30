@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "397612386468",
+    "project_id": "notes-assistant-f1c7e",
+    "storage_bucket": "notes-assistant-f1c7e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:397612386468:android:481197e1945262b5edbe31",
+        "android_client_info": {
+          "package_name": "com.studynotes.assistant"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "397612386468-cf04bramsiu4ju07e7dv8ts1d488to06.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCLcNoSrc2uKgPsqtIskJ2hJsXBQnRoEUI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "397612386468-cf04bramsiu4ju07e7dv8ts1d488to06.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
