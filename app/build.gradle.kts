@@ -30,6 +30,7 @@ android {
 
     buildFeatures {
         compose = true
+        buildConfig = true
     }
 
     compileOptions {
@@ -57,9 +58,17 @@ android {
     }
 
     buildTypes {
+        debug {
+            // Local dev: emulator -> host machine's localhost via the
+            // special 10.0.2.2 alias. Uvicorn must be running with
+            // `--host 0.0.0.0` on your machine for this to be reachable.
+            buildConfigField("String", "API_BASE_URL", "\"http://10.0.2.2:8000/\"")
+        }
         release {
             isMinifyEnabled = false
             signingConfig = signingConfigs.getByName("release")
+            // Production: real deployed backend on Render.
+            buildConfigField("String", "API_BASE_URL", "\"https://study-notes-rag-cku8.onrender.com/\"")
         }
     }
 }
